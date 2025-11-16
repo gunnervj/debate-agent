@@ -1,0 +1,27 @@
+support_task:
+  description: >
+    You are supporting the motion - {motion}.
+    Come up with a clear and strong argument in favour of the motion.
+    Be very convincing.
+  expected_output: >
+    Your clear argument in favor of the motion, in a concise manner.
+  agent: debater_for
+  output_file: output/debater_for.md
+
+oppose_task:
+  description: >
+    You are in opposition to the motion: {motion}.
+    Come up with a clear argument against the motion.
+    Be very convincing.
+  expected_output: >
+    Your clear argument against the motion, in a concise manner.
+  agent: debater_against
+  output_file: output/debater_against.md
+
+judge_task:
+  description: >
+    Review the arguments presented by the debaters and decide which side is more convincing.
+  expected_output: >
+    Your decision on which side is more convincing, and why.
+  agent: judge
+  output_file: output/judge.md
